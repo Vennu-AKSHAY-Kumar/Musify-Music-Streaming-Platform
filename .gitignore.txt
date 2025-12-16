@@ -1,0 +1,11 @@
+# React
+node_modules/
+build/
+.env
+
+# Spring Boot
+target/
+*.log
+
+# OS
+.DS_Store
